@@ -36,10 +36,12 @@ The gateway is not publicly downloadable. Signed Linux x86_64 builds go to desig
 Every build we send is signed with one Ed25519 key, held offline. Its public half is in [`allowed_signers`](allowed_signers):
 
 ```
-release@cybercircuit.ai namespaces="cybercircuit-release" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBFu0A1fDzovoVloCtVVa424IDdQRDILbFqm8WosiOhT
+release@cybercircuit.ai namespaces="cybercircuit-release" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIwWGZtLbysS0lp2UCTYFZGf/2XKZoaSfmk3pzCj05Dv
 ```
 
-Fingerprint: `SHA256:yp+kIpuLgQ9ENakbk0Sm0y3uSf2WYW4NhtaqT+BRcT4`
+Fingerprint: `SHA256:yMwN9MfXcsiqkahrUbPKwoDwviDnpjPNw5DweqPNGjA` (created 2026-12-29)
+
+**Key history:** the previous key (`SHA256:yp+kIpuLgQ9ENakbk0Sm0y3uSf2WYW4NhtaqT+BRcT4`, created 2026-10-23) was lost and is retired as of 2026-12-29. It signed only `v0.1.0-eval.4`, which was public for about ten minutes and was never sent to anyone. Do not trust signatures made with it. Because the old key is lost, there is no handover signature from it; trust the new key by checking that this README and cybercircuit.ai/get.html agree.
 
 The same fingerprint is published on [cybercircuit.ai/get.html](https://cybercircuit.ai/get.html). Check that both agree before trusting the key. Verify a build with OpenSSH, which every Linux has:
 
